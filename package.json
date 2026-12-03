@@ -1,0 +1,26 @@
+{
+  "name": "qbf-intelligence-platform",
+  "version": "1.0.0",
+  "description": "Quantified Boolean Formula Solver with Difficulty Prediction, Intelligent Solver Portfolio Selection, and Certificate Verification",
+  "scripts": {
+    "start_backend": "powershell -ExecutionPolicy Bypass -File ./start_backend.ps1",
+    "start:backend": "powershell -ExecutionPolicy Bypass -File ./start_backend.ps1",
+    "backend": "powershell -ExecutionPolicy Bypass -File ./start_backend.ps1",
+    "start_frontend": "npm --prefix frontend run dev",
+    "start:frontend": "npm --prefix frontend run dev",
+    "frontend": "npm --prefix frontend run dev",
+    "start_all": "powershell -ExecutionPolicy Bypass -File ./start_all.ps1",
+    "start": "powershell -ExecutionPolicy Bypass -File ./start_all.ps1",
+    "seed_db": "powershell -ExecutionPolicy Bypass -Command \"& ./backend/venv/Scripts/python.exe scripts/seed_database.py\"",
+    "test_engine": "powershell -ExecutionPolicy Bypass -Command \"& ./backend/venv/Scripts/python.exe -m pytest tests/test_qbf_engine.py -v\""
+  },
+  "keywords": [
+    "qbf",
+    "sat",
+    "fastapi",
+    "react",
+    "formal-methods"
+  ],
+  "author": "",
+  "license": "MIT"
+}

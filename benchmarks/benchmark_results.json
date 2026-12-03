@@ -1,0 +1,332 @@
+{
+  "execution_date": "2026-10-21 15:37:12",
+  "total_instances": 12,
+  "total_solver_runs": 12,
+  "average_runtime_ms": 0.071,
+  "instances": [
+    {
+      "name": "trivial_sat_1qbf",
+      "description": "Trivially satisfiable single-variable existential formula",
+      "expected_category": "EASY",
+      "variables": 1,
+      "clauses": 1,
+      "universal_vars": 0,
+      "existential_vars": 1,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.9,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.04,
+          "timed_out": false,
+          "verification_status": "VALID",
+          "final_decision": "ACCEPT",
+          "certificate_type": "TRUTH_ASSIGNMENT"
+        }
+      ]
+    },
+    {
+      "name": "trivial_unsat_contradiction",
+      "description": "Trivial contradiction \u2203x (x \u2227 \u00acx)",
+      "expected_category": "EASY",
+      "variables": 1,
+      "clauses": 2,
+      "universal_vars": 0,
+      "existential_vars": 1,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.9,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "FALSE",
+          "runtime_ms": 0.023,
+          "timed_out": false,
+          "verification_status": "MISSING",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "forall_unsat_single",
+      "description": "Trivial universal falsity \u2200x (x)",
+      "expected_category": "EASY",
+      "variables": 1,
+      "clauses": 1,
+      "universal_vars": 1,
+      "existential_vars": 0,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.82,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "FALSE",
+          "runtime_ms": 0.017,
+          "timed_out": false,
+          "verification_status": "NOT_SUPPORTED",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "zero_clauses_vacuous_true",
+      "description": "Formula with 0 clauses (empty conjunction = True)",
+      "expected_category": "EASY",
+      "variables": 2,
+      "clauses": 0,
+      "universal_vars": 0,
+      "existential_vars": 2,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.9,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.005,
+          "timed_out": false,
+          "verification_status": "MISSING",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "simple_2qbf_tautology",
+      "description": "\u2200x \u2203y (x \u2228 y) - SAT because y can match when x is false",
+      "expected_category": "EASY",
+      "variables": 2,
+      "clauses": 1,
+      "universal_vars": 1,
+      "existential_vars": 1,
+      "quantifier_alternations": 1,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.82,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.025,
+          "timed_out": false,
+          "verification_status": "NOT_SUPPORTED",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "2qbf_exist_forall_sat",
+      "description": "\u2203x \u2200y (x \u2228 y) - SAT by choosing x=True",
+      "expected_category": "EASY",
+      "variables": 2,
+      "clauses": 1,
+      "universal_vars": 1,
+      "existential_vars": 1,
+      "quantifier_alternations": 1,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.82,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.019,
+          "timed_out": false,
+          "verification_status": "NOT_SUPPORTED",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "2qbf_implication_chain",
+      "description": "\u2200x\u2081 \u2203x\u2082: (x\u2081 \u2192 x\u2082) \u2227 (\u00acx\u2081 \u2192 \u00acx\u2082) i.e. x\u2081 \u2194 x\u2082",
+      "expected_category": "EASY",
+      "variables": 2,
+      "clauses": 2,
+      "universal_vars": 1,
+      "existential_vars": 1,
+      "quantifier_alternations": 1,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.82,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.253,
+          "timed_out": false,
+          "verification_status": "NOT_SUPPORTED",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "3qbf_alternation_depth",
+      "description": "\u2203x\u2081 \u2200x\u2082 \u2203x\u2083: 3 quantifier blocks, 2 alternations",
+      "expected_category": "MEDIUM",
+      "variables": 3,
+      "clauses": 3,
+      "universal_vars": 1,
+      "existential_vars": 2,
+      "quantifier_alternations": 2,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.82,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.049,
+          "timed_out": false,
+          "verification_status": "NOT_SUPPORTED",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "sat_graph_coloring_k3",
+      "description": "Triangle graph 3-coloring encoding (pure existential SAT)",
+      "expected_category": "MEDIUM",
+      "variables": 9,
+      "clauses": 8,
+      "universal_vars": 0,
+      "existential_vars": 9,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.9,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.282,
+          "timed_out": false,
+          "verification_status": "VALID",
+          "final_decision": "ACCEPT",
+          "certificate_type": "TRUTH_ASSIGNMENT"
+        }
+      ]
+    },
+    {
+      "name": "qbf_adversarial_game",
+      "description": "Adversarial game 2QBF \u2200x\u2081,x\u2082 \u2203y\u2081,y\u2082 with competing clauses",
+      "expected_category": "HARD",
+      "variables": 4,
+      "clauses": 6,
+      "universal_vars": 2,
+      "existential_vars": 2,
+      "quantifier_alternations": 1,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.82,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.066,
+          "timed_out": false,
+          "verification_status": "NOT_SUPPORTED",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "pigeonhole_qbf_2p_1h",
+      "description": "Pigeonhole principle 2 pigeons into 1 hole (UNSAT)",
+      "expected_category": "MEDIUM",
+      "variables": 2,
+      "clauses": 3,
+      "universal_vars": 0,
+      "existential_vars": 2,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.9,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "FALSE",
+          "runtime_ms": 0.018,
+          "timed_out": false,
+          "verification_status": "MISSING",
+          "final_decision": "UNVERIFIED",
+          "certificate_type": "NONE"
+        }
+      ]
+    },
+    {
+      "name": "medium_subset_sum_qbf",
+      "description": "Subset-sum encoding 6 variables target sum reachability",
+      "expected_category": "MEDIUM",
+      "variables": 6,
+      "clauses": 7,
+      "universal_vars": 0,
+      "existential_vars": 6,
+      "quantifier_alternations": 0,
+      "predicted_difficulty": "EASY",
+      "prediction_method": "rule_based",
+      "confidence": 0.9,
+      "portfolio_selected": "baseline",
+      "portfolio_reason": "Built-in Baseline solver selected (external solvers DepQBF/CAQE/CADET are not installed on this host).",
+      "solver_runs": [
+        {
+          "solver_name": "baseline",
+          "solver_version": "1.0.0",
+          "result": "TRUE",
+          "runtime_ms": 0.059,
+          "timed_out": false,
+          "verification_status": "VALID",
+          "final_decision": "ACCEPT",
+          "certificate_type": "TRUTH_ASSIGNMENT"
+        }
+      ]
+    }
+  ]
+}
